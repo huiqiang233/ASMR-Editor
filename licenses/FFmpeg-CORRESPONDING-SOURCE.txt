@@ -1,0 +1,9 @@
+Public package does NOT redistribute FFmpeg binaries; its opt-in installer references the following GPLv3 executable/shared library release from the official FFmpeg-listed BtbN build:
+https://github.com/BtbN/FFmpeg-Builds/releases/tag/autobuild-2026-12-29-12-42
+ffmpeg-n8.1.4-54-gc9f829d653-win64-gpl-shared-8.1.zip
+SHA256 aee8a88cfcf4047157c3aab79e1a89568ac73de4c884f90491721ce419278fa2
+
+Source: https://github.com/FFmpeg/FFmpeg/tree/c9f829d6537c35a5754b54464cc884e3ad4b69ac
+Build recipe: https://github.com/BtbN/FFmpeg-Builds/tree/a6222845551dbde93de4ada2df6b9e3b0057830a
+The immutable upstream URLs above identify archived source and build recipes. The archived build scripts contain the exact pinned dependency repositories, versions/commits, patches, configuration, environment and build commands. See pinned-dependency-source-references.tsv for source URLs; follow the original scripts to obtain each linked library's corresponding source. Build with Bash and Docker per archived README: ./makeimage.sh win64 gpl-shared 8.1 ; ./build.sh win64 gpl-shared 8.1 . Pin FFmpeg to the archived commit above. Sources remain accessible from the specified upstream immutable commits; archive both source tarballs and the linked libraries' corresponding sources if redistributing offline. If you redistribute FFmpeg binaries yourself, ensure complete corresponding source and GPL notices accompany those binaries.
+FFmpeg license and legal information: https://ffmpeg.org/legal.html

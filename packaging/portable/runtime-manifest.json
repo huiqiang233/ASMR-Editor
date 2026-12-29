@@ -1,0 +1,41 @@
+[
+  {
+    "filename": "ctranslate2-4.9.5-cp313-cp313-win_amd64.whl",
+    "sha256": "d0afb4e99871a7561d4ac2e8014b7641987f73a79c2c5a3455327f05ccf4ef42",
+    "bytes": 24416126,
+    "project": "ctranslate2",
+    "version": "4.9.5",
+    "kind": "ct2"
+  },
+  {
+    "filename": "nvidia_cublas_cu12-12.8.4.1-py3-none-win_amd64.whl",
+    "sha256": "47e9b82132fa8d2b4944e708049229601448aaad7e6f296f630f2d1a32de35af",
+    "bytes": 567544208,
+    "project": "nvidia-cublas-cu12",
+    "version": "12.8.4.1",
+    "kind": "gpu"
+  },
+  {
+    "filename": "nvidia_cuda_runtime_cu12-12.8.90-py3-none-win_amd64.whl",
+    "sha256": "c0c6027f01505bfed6c3b21ec546f69c687689aad5f1a377554bc6ca4aa993a8",
+    "bytes": 944318,
+    "project": "nvidia-cuda-runtime-cu12",
+    "version": "12.8.90",
+    "kind": "gpu"
+  },
+  {
+    "filename": "nvidia_cudnn_cu12-9.8.0.87-py3-none-win_amd64.whl",
+    "sha256": "b4b5cfddc32aa4180f9d390ee99e9a9f55a89e7087329b41aba4319327e22466",
+    "bytes": 684630375,
+    "project": "nvidia-cudnn-cu12",
+    "version": "9.8.0.87",
+    "kind": "gpu"
+  },
+  {
+    "filename": "ffmpeg-n8.1.4-54-gc9f829d653-win64-gpl-shared-8.1.zip",
+    "sha256": "aee8a88cfcf4047157c3aab79e1a89568ac73de4c884f90491721ce419278fa2",
+    "bytes": 92843540,
+    "url": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-12-29-12-42/ffmpeg-n8.1.4-54-gc9f829d653-win64-gpl-shared-8.1.zip",
+    "kind": "ffmpeg"
+  }
+]

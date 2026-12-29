@@ -1,0 +1,49 @@
+ASMR Editor V1.4.0 test report
+Environment: Dot cloud Linux, Python 3.12, faster-whisper 1.2.1, CPU.
+Tests use generated material only, never personal replays.
+
+6/6 core tests passed:
+- interval overlap, selection switch, clipping endpoints and full-deletion protection
+- outward video frame snapping, low-confidence review
+- real FFmpeg stereo WAV and MP4 end-to-end, Chinese/spaced paths
+- output lengths nominal 5.600 s; video/audio track duration deviation <0.05s;
+  WAV sample count 268800 at 48000Hz, original separate L/R test frequencies preserved
+- UTF-8 BOM CSV; original SHA256 unchanged; refuse overwrite
+
+Real model+export test:
+- Multilingual tiny model weights downloaded; repeat test with HF_HUB_OFFLINE=1 passed.
+- 12.000 s original synthetic audio, English synthesized spoken phrases (not real ASMR whispers)
+  left phrase 2.000–4.515s; lower-volume right phrase 7.000–9.340s.
+- Balanced default pre/post margin 0.40/0.25s:
+  automatic cut 1.460–4.602s and 6.960–9.570s; low-confidence right candidate additionally flagged.
+- Both synthetic speech intervals fully covered by selected cuts.
+- Three synthetic nonverbal taps (0.5, 5.45, 10.7s) all preserved.
+- Output 6.248s, 48kHz stereo WAV; timestamp mapping written.
+- This is a functional test, NOT a real whisper accuracy benchmark.
+
+Not verified: Windows GUI interaction and CUDA on RTX 5070; long real replay performance;
+music/noise/whisper detection accuracy on real footage. Python GUI parsed successfully.
+
+Installer update (Python 3.13.9):
+- pip dry-run --only-binary=:all: --platform win_amd64 --python-version 3.13.9 --implementation cp --abi cp313 -r requirements.txt succeeded across the full requirement graph.
+- Selected native wheels: numpy 2.6.0 cp313, ctranslate2 4.9.5 cp313, onnxruntime 1.32.0 cp313, av 19.1.0 cp312-abi3, tokenizers 0.23.3 cp310-abi3; all compatible with common Windows x64 CPython 3.13.9.
+- Runtime checker executed on cloud Linux CPython 3.13.5 and 3.12.16; exact requested 3.13.9 x64 predicate passed; rejected 32-bit, free-threaded, ARM64, unsupported versions/implementation.
+- Windows launcher batch script itself cannot run in this Linux environment; native Windows installation remains untested. Existing supported venv is reused.
+
+Installer direct-path correction: a Windows launcher version used 3.13-64 selector not found. Removed all runtime-tag launch calls, validated executable paths from PATH and legacy/new launcher -0p listings, and added an explicit quoted path override. No Windows runtime auto-install. Windows batch runtime verification must be completed on native Windows device.
+
+Cancellation / local CUDA runtime update:
+- 8/8 automated tests passed: existing six, active subprocess cancellation, multi-window cooperative cancellation/analysis temp cleanup, actual fallback exception string preserved, explicit CUDA no fallback. Model inference in cancellation test is mocked; no subsequent window processed.
+- Real offline tiny model CPU speech+tap end-to-end passed again (6.248s output).
+- Windows cp313.9 GPU runtime three-wheel dry-run passed (cuBLAS 12.8.4.1, CUDA runtime 12.8.90, cuDNN 9.8.0.87). Manual native Windows GPU inference remains to verify with gpu-check.bat.
+- GUI Python compilation passed; Tk actual interactive Windows behavior unverified.
+
+V1.1.0 regression: 16/16 automated tests passed; includes 250 randomized overlap/union/idempotence cases, gray candidate overlap, previous plan save/load and retained duration, extreme selection, GUI bulk select/undo and manual-edit protection, settings validation and atomic failure, actual timing callbacks/rolling ETA/backend reset/slow-window handling, hardware-name fallback. Real offline tiny model test again passed, same 6.248s nominal output and all 3 taps preserved. White/gray candidate now splits at 6.960s rather than overlapping selected segment, selected cut union unchanged. Windows real GUI/driver verification must be done on the destination device; this revision preserves previous GPU DLL search.
+
+V1.2.0 regression: 21/21 tests passed, plus original real offline tiny synthetic speech/tap test passed (6.248s, 3 taps preserved). Real CPU H.264 4s generated stereo test cut to 3s, sample rate 48kHz, stereo, audio/video difference <0.05s, source hash unchanged, BOM CSV and real FFmpeg media timestamps. Actual cloud NVENC generated black-frame probe returned unavailable: Cannot load libcuda.so.1, so cloud physical GPU encoding not verified. Simulated mid-encode NVENC failure cleans partial intermediate and auto retries CPU; explicit NVENC fails without creating output. Selection UI method tested with fake Treeview multiple merged selections, focused time anchor and scroll position. Mouth policy simulated ASR demonstrates ham/mouth/noise/weak candidates remain gray, strong supported language auto-selected, baseline unchanged; real synthetic speech tiny model optional policy produces selected language and reviewable gray candidates, not a true ASMR accuracy test. Export ETA reset on backend/phase change, observed actual media progress only. CLI --version V1.2.0 verified. Windows interactive GUI and physical NVIDIA NVENC source-size encoding still require device validation.
+
+V1.3.0: 21 old and 7 new tests passed (28 in total across regression runs). Real grouped vs legacy 48 kHz stereo lossless audio sample sequence exactly matches expected selected source samples; generated indexed video frame order exactly follows intended 10fps frame set within H264 luminance compression tolerance; 29.97fps/44.1kHz output correct frame number and A/V duration difference <0.05s. Long-gap intervals select individual path. Simulated group failure discards only its partial output and retries individual pieces. Actual slow FFmpeg process cancellation <5s; actual export and pre-publication cancellation produce no partial output, source unchanged; concurrent destination file not overwritten. Real tiny ASR synthetic test remains 6.248s and preserves 3 test taps. CPU benchmark: generated 960x540/30fps 60s, 30 kept intervals with variable short gaps, 45s retained, legacy 30 batches 12.058s, grouped 5 batches 8.035s, speedup 1.501x; both 1350 frames, A/V durations old45.000/45.000s, new44.999/45.000s, 48k stereo, input hash and CSV BOM verified, no group fallback. Physical NVENC Windows benchmark and interactive GUI must be verified on target PC; cloud has no NVIDIA GPU. No forced GPU decoding.
+
+V1.4.0: 33/33 tests passed (28 previous + 5 new hardware/label tests). Simulated RTX 5070 12GiB -> large-v3 quality recommendation, turbo alternative; CPU mode -> small; smaller VRAM tiers/unknown RAM/multi-GPU/default CUDA-visible masks tested. No GPU inference or download triggered. Actual GUI controller mock proves device changes update one recommendation marker without changing the selected canonical model, and the saved model ID remains canonical. Real Windows GUI/hardware label probe remains to be checked on native Windows device.
+
+Public portable installer cloud test: user refusal performs no download or promotion; CPU profile successfully verifies original official CTranslate2 wheel and exact Intel runtime SHA256, and official FFmpeg archive from a local offline archive directory; runtime-ready marker only appears after validated promotion. Windows native startup and actual network path not verified.

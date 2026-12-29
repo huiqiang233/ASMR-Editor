@@ -1,0 +1,8 @@
+CPython 3.13.17 Windows AMD64: https://www.python.org/ftp/python/3.13.17/python-3.13.17-amd64.zip
+SHA256 b26ca4b4ee51e157836049934d2b8eabd55939be296f3130254251b6df96ec2f
+PSF and bundled component notices: runtime/LICENSE.txt; upstream source https://github.com/python/cpython/tree/v3.13.17. Tcl/Tk included in official Python archive.
+Python packages: original licenses/third-party notices retained under runtime/Lib/site-packages/*.dist-info. DEPENDENCIES.tsv lists exact released wheels and source release URLs. CTranslate2: https://github.com/OpenNMT/CTranslate2/tree/v4.9.5; tokenizers: https://github.com/huggingface/tokenizers/tree/v0.23.3; Silero VAD: https://github.com/snakers4/silero-vad .
+faster-whisper 1.2.1: MIT upstream, https://github.com/SYSTRAN/faster-whisper/tree/v1.2.1. Modified ONLY to make optional PyAV direct-file decoding a lazy import; this app always supplies NumPy PCM decoded through bundled FFmpeg. See faster-whisper-portable.patch and patch_fw.py. No generic direct-file API is promised by this distribution.
+Go 1.27.5 launcher source and Go runtime license included. Build: GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go build -trimpath -buildvcs=false -ldflags="-H=windowsgui -s -w" -o ASMREditor.exe launcher.go
+
+Intel oneAPI runtime from upstream CTranslate2 wheel preserved unchanged. Intel OpenMP 2025.3.0 wheel license and third-party notices included; Intel oneMKL license FAQ: https://www.intel.com/content/www/us/en/developer/articles/tool/onemkl-license-faq.html . Microsoft Visual C++ redistributable: https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist .

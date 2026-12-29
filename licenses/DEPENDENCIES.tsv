@@ -1,0 +1,22 @@
+Name	Version	Original wheel	SHA256	PyPI release/source	License metadata
+PySocks	1.7.1	PySocks-1.7.1-py3-none-any.whl	2725bd0a9925919b9b51739eea5f9e2bae91e83288108a9ad338b2e3a4435ee5	https://pypi.org/project/PySocks/1.7.1/	BSD
+certifi	2026.11.20	certifi-2026.11.20-py3-none-any.whl	7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f	https://pypi.org/project/certifi/2026.11.20/	MPL-2.0
+charset-normalizer	3.5.3	charset_normalizer-3.5.3-cp313-cp313-win_amd64.whl	cb18428af7399e0a6f7e3b45f110d57a1a47cf07fd4b3ce50e2366d99a38959a	https://pypi.org/project/charset-normalizer/3.5.3/	MIT
+ctranslate2	4.9.5	ctranslate2-4.9.5-cp313-cp313-win_amd64.whl	d0afb4e99871a7561d4ac2e8014b7641987f73a79c2c5a3455327f05ccf4ef42	https://pypi.org/project/ctranslate2/4.9.5/	MIT
+faster-whisper	1.2.1	faster_whisper-1.2.1-py3-none-any.whl	79a66ad50688c0b794dd501dc340a736992a6342f7f95e5811be60b5224a26a7	https://pypi.org/project/faster-whisper/1.2.1/	MIT
+filelock	4.7.0	filelock-4.7.0-py3-none-any.whl	4683ff145006a0a568ae9ebcacedab5b7c36974ff1852beb8d24eb543b68769b	https://pypi.org/project/filelock/4.7.0/	MIT
+flatbuffers	26.12.11	flatbuffers-26.12.11-py3-none-any.whl	d66fbef33012bcb895eed8254f91ced8c3d5ef4ed6019ae3fe96195edd53e6b3	https://pypi.org/project/flatbuffers/26.12.11/	Apache 2.0
+fsspec	2026.9.0	fsspec-2026.9.0-py3-none-any.whl	8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f	https://pypi.org/project/fsspec/2026.9.0/	BSD-3-Clause
+hf-xet	1.8.2	hf_xet-1.8.2-cp38-abi3-win_amd64.whl	314b8ad7f03acfa754cbe42f4e3776da9b5f5e53ee833a5de529ed098cceaaa2	https://pypi.org/project/hf-xet/1.8.2/	Apache-2.0
+huggingface_hub	0.36.2	huggingface_hub-0.36.2-py3-none-any.whl	48f0c8eac16145dfce371e9d2d7772854a4f591bcb56c9cf548accf531d54270	https://pypi.org/project/huggingface_hub/0.36.2/	Apache
+idna	3.22	idna-3.22-py3-none-any.whl	31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4	https://pypi.org/project/idna/3.22/	BSD-3-Clause
+numpy	2.6.0	numpy-2.6.0-cp313-cp313-win_amd64.whl	7fb5108428ca11eee17d8323ffaa75a9e3b27dcf5a24d59195eaecbbc7a7a6a3	https://pypi.org/project/numpy/2.6.0/	BSD-3-Clause AND 0BSD AND MIT AND CC0-1.0
+onnxruntime	1.32.0	onnxruntime-1.32.0-cp313-cp313-win_amd64.whl	c7f9aa98036ba2a47aa041a4a8c6d0a1f7bfe1bde44c131dcd15ce334f2f148d	https://pypi.org/project/onnxruntime/1.32.0/	MIT License
+packaging	26.4	packaging-26.4-py3-none-any.whl	81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2	https://pypi.org/project/packaging/26.4/	Apache-2.0 OR BSD-2-Clause
+protobuf	7.37.1	protobuf-7.37.1-cp310-abi3-win_amd64.whl	95e9203bdda228df098d4edee78602d00d31939189cddebd488e2c3990834cc8	https://pypi.org/project/protobuf/7.37.1/	BSD-3-Clause
+PyYAML	6.0.5	pyyaml-6.0.5-cp313-cp313-win_amd64.whl	3070a496f8da53a60a49c809704bb9114f12ddada9eac7c5adabf7b41dd62230	https://pypi.org/project/PyYAML/6.0.5/	MIT
+requests	2.34.2	requests-2.34.2-py3-none-any.whl	2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0	https://pypi.org/project/requests/2.34.2/	Apache-2.0
+tokenizers	0.23.3	tokenizers-0.23.3-cp310-abi3-win_amd64.whl	1f0823bb00c5fdc98e487354d54dd55a03848d61a1a0bf29a68c77f24f3b26c3	https://pypi.org/project/tokenizers/0.23.3/	See included notices
+tqdm	4.70.2	tqdm-4.70.2-py3-none-any.whl	5420da0446299e28e4ffacbf567e78f76c304202c830ce2d8333284137ec592e	https://pypi.org/project/tqdm/4.70.2/	MPL-2.0 AND MIT
+typing_extensions	4.16.0	typing_extensions-4.16.0-py3-none-any.whl	481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8	https://pypi.org/project/typing_extensions/4.16.0/	PSF-2.0
+urllib3	2.8.1	urllib3-2.8.1-py3-none-any.whl	12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435	https://pypi.org/project/urllib3/2.8.1/	MIT
